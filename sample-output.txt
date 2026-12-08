@@ -1,0 +1,12 @@
+TEST FIXTURE ONLY {
+  component: 'miner-simulation',
+  pool: 'stratum+tcp://pool.example.invalid:3333',
+  wallet: 'DEMO_WALLET_NOT_REAL',
+  algorithm: 'randomx',
+  mode: 'SIMULATION_ONLY',
+  nonce: '3cf352e9',
+  hashesPerSecond: 0,
+  acceptedShares: 0,
+  networkConnectionAttempted: false,
+  cpuMiningPerformed: false
+}
